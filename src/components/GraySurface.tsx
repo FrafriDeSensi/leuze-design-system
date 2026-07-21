@@ -1,5 +1,4 @@
 import React from 'react';
-import './GraySurface.css';
 
 export type GraySurfaceVariant = 'top' | 'side';
 
