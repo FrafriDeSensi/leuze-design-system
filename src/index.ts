@@ -1,4 +1,4 @@
-import './tokens/tokens.css';
+import './injectStyles';
 
 export { Button } from './components/Button';
 export type { ButtonProps, ButtonVariant } from './components/Button';
