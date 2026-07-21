@@ -1,6 +1,6 @@
 {
-  "name": "@leuze/design-system",
-  "version": "0.1.0",
+  "name": "@leuzeelecronics/design-system",
+  "version": "0.2.0",
   "description": "Design system Leuze Electronic per Figma Make kit \u2014 bottoni, tipografia, layout 'graue Fl\u00e4che'",
   "type": "module",
   "main": "./dist/leuze-design-system.cjs.js",
